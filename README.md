@@ -10,7 +10,7 @@
 <p align="center">
   <img alt="Python" src="https://img.shields.io/badge/python-3.9%2B-blue">
   <img alt="Platform" src="https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-lightgrey">
-  <img alt="License" src="https://img.shields.io/badge/license-MIT-green">
+  <img alt="License: MITNC-1.0" src="https://img.shields.io/badge/license-MITNC--1.0-green">
   <img alt="Dependencies" src="https://img.shields.io/badge/deps-stdlib%20(rich%2Ftextual%20optional)-blueviolet">
 </p>
 
@@ -179,6 +179,6 @@ If your `Documents` folder is redirected, run the tool from inside your Mods fol
 
 ## License
 
-MIT &mdash; see [LICENSE](LICENSE).
+[MIT + NO CLAUDE (MITNC-1.0)](LICENSE).
 
 > Not affiliated with Mechanistry. "Timberborn" is a trademark of its respective owner. This is a fan-made, unofficial tool.
